@@ -1,0 +1,10 @@
+case,total_dofs,free_dofs,method,probe_mse_target,mean_probe_mse,mean_time_ms,speedup_vs_comsol,training_min
+Case I,320,260,COMSOL 6.0,2.0e-07,,1008.511,1.0,
+Case I,320,260,Discrete energy (FP32),2.0e-07,1.38e-07,1.589,634.5,6.07
+Case I,320,260,Discrete energy (FP16),2.0e-07,1.53e-07,1.627,619.8,
+Case II,320,260,COMSOL 6.0,8.0e-07,,1126.712,1.0,
+Case II,320,260,Discrete energy (FP32),8.0e-07,4.65e-07,2.769,406.9,6.03
+Case II,320,260,Discrete energy (FP16),8.0e-07,6.17e-07,2.842,396.5,
+Case III,283.3,226.7,COMSOL 6.0,8.0e-08,,790.921,1.0,
+Case III,283.3,226.7,Discrete energy (FP32),8.0e-08,4.25e-08,1.738,455.0,20.18
+Case III,283.3,226.7,Discrete energy (FP16),8.0e-08,5.36e-08,1.824,433.7,

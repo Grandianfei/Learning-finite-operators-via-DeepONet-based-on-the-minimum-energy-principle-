@@ -1,0 +1,15 @@
+case,method,element_order,train_samples,test_samples,mean_nodal_mse,mean_spatial_l2,mean_spatial_rel_l2_pct,training_time_s
+Case I,DeepONet (supervised),1,805,42,2.38e-06,1.14e-03,0.476,366.13
+Case I,PINN-DeepONet,1,805,42,5.69e-06,2.33e-03,0.952,636.79
+Case I,FEONet-type,1,805,42,8.17e-08,2.06e-04,0.085,361.39
+Case I,Discrete energy,1,805,42,1.99e-07,3.14e-04,0.130,364.01
+Case II,DeepONet (supervised),1,805,42,2.16e-06,1.09e-03,0.241,359.53
+Case II,PINN-DeepONet,1,805,42,6.36e-05,7.99e-03,1.758,654.02
+Case II,FEONet-type,1,805,42,4.00e-07,4.30e-04,0.095,362.02
+Case II,Discrete energy,1,805,42,7.93e-07,6.13e-04,0.135,361.55
+Case III,DeepONet (supervised),1,2710,678,4.63e-07,4.34e-04,0.179,1218.25
+Case III,PINN-DeepONet,1,2710,678,7.07e-06,2.41e-03,0.983,2084.78
+Case III,FEONet-type,1,2710,678,3.40e-08,1.30e-04,0.054,1212.08
+Case III,Discrete energy,1,2710,678,7.17e-08,1.76e-04,0.073,1210.88
+Case I (single),Discrete energy,2,1,15,7.52e-05,7.78e-03,3.206,12.93
+Case I (single),FEONet-type,2,1,15,1.28e-04,9.94e-03,4.096,12.90

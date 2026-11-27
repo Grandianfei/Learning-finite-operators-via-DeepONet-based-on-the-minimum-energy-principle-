@@ -1,0 +1,4 @@
+case,test_queries,comsol_update_assem_solve_ms,comsol_extract_ms,deeponet_input_lift_ms,deeponet_fwd_copy_ms,deeponet_extract_ms
+Case I,42,997.98,10.53,0.208,1.342,0.040
+Case II,42,1110.18,16.53,1.024,1.665,0.080
+Case III,678,782.24,8.68,0.254,1.434,0.050

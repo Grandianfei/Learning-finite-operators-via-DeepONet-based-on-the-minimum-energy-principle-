@@ -1,0 +1,5 @@
+mesh_total_dofs,mesh_free_dofs,fixed_matrix_assembly_ms,sparse_lu_factorization_ms,per_sample_load_ms,per_sample_solve_ms,deeponet_training_s
+320,260,4.62,0.79,0.294,0.028,364.01
+1217,1097,14.90,3.81,0.796,0.114,363.61
+4745,4505,56.26,563.70,3.095,2.836,377.44
+18737,,261.56,17522.39,22.298,34.281,

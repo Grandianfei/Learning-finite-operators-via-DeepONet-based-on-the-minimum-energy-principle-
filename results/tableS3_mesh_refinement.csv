@@ -1,0 +1,4 @@
+total_dofs,free_dofs,fem_vs_fine_mse,discrete_energy_vs_same_mesh_fem_nodal_mse,discrete_energy_vs_fine_mse
+320,260,8.92e-06,1.99e-07,9.05e-06
+1217,1097,5.19e-07,1.50e-07,6.60e-07
+4745,4505,2.41e-08,2.14e-07,2.38e-07

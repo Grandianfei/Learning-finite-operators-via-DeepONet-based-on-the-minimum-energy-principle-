@@ -1,0 +1,4 @@
+case,distinct_test_fields,deeponet_supervised_mse,pinn_deeponet_mse,feonet_type_mse,discrete_energy_mse
+Case I,27,2.63e-06,5.72e-06,9.90e-08,2.46e-07
+Case II,27,2.38e-06,6.37e-05,4.61e-07,8.98e-07
+Case III,463,4.79e-07,7.10e-06,3.71e-08,7.69e-08

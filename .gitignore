@@ -1,0 +1,32 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Large generated datasets, checkpoints, and outputs
+data/
+raw_data/
+runs/
+outputs/
+*.mat
+*.npz
+*.pt
+*.pth
+*.log
+*.class
+
+# Keep curated pretrained checkpoints and published benchmark summary tables
+!pretrained_models/
+!pretrained_models/*.pt
+!results/
+!results/*.csv
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
